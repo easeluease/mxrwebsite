@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowRight, Users, Trophy, Lightbulb, Calendar, MapPin } from 'lucide-react';
+import ThreeDBackground from './ThreeDBackground';
 
 interface HomeProps {
   setActiveTab: (tab: string) => void;
@@ -8,6 +9,7 @@ interface HomeProps {
 const Home: React.FC<HomeProps> = ({ setActiveTab }) => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700">
+      <ThreeDBackground />
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700 text-white overflow-hidden">
         <div className="absolute inset-0 bg-black opacity-20"></div>
@@ -20,7 +22,7 @@ const Home: React.FC<HomeProps> = ({ setActiveTab }) => {
         <div className="relative max-w-7xl mx-auto px-4 py-24 lg:py-32">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h1 className="text-5xl lg:text-7xl font-black mb-6 leading-tight">
+              <h1 className="text-4xl sm:text-5xl lg:text-7xl font-black mb-6 leading-tight">
                 <span className="block tracking-wide">MILPITAS <span className="text-yellow-400">XTREME</span> ROBOTICS</span>
               </h1>
               <div className="flex flex-col sm:flex-row gap-4">
@@ -60,9 +62,9 @@ const Home: React.FC<HomeProps> = ({ setActiveTab }) => {
                   </div>
                   
                 <img
-                  src="mxrclub.webp"
+                  src="/homePage1.png"
                   alt="Robotics team working"
-                  className="w-full h-auto object-contain rounded-xl group-hover:brightness-110 transition-all duration-500 transform group-hover:scale-[1.02]"
+                  className="w-full h-auto object-contain rounded-xl group-hover:brightness-110 transition-all duration-500 transform group-hover:scale-[1.02] min-h-[300px] sm:min-h-[400px]"
                 />
                   
                   {/* Holographic overlay */}
@@ -75,45 +77,45 @@ const Home: React.FC<HomeProps> = ({ setActiveTab }) => {
       </section>
 
       {/* Stats Section */}
-      <section className="py-16 bg-black/20 backdrop-blur-sm">
+      <section className="py-12 sm:py-16 bg-black/20 backdrop-blur-sm">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 sm:gap-12 max-w-4xl mx-auto">
             <div className="text-center">
-              <div className="text-4xl lg:text-5xl font-black text-yellow-400 mb-2">50+</div>
-              <p className="text-gray-200 font-semibold uppercase tracking-wide text-sm">Team Members</p>
+              <div className="text-3xl sm:text-4xl lg:text-5xl font-black text-yellow-400 mb-2">50+</div>
+              <p className="text-gray-200 font-semibold uppercase tracking-wide text-xs sm:text-sm">Team Members</p>
             </div>
             <div className="text-center">
-              <div className="text-4xl lg:text-5xl font-black text-yellow-400 mb-2">8</div>
-              <p className="text-gray-200 font-semibold uppercase tracking-wide text-sm">Awards Won</p>
+              <div className="text-3xl sm:text-4xl lg:text-5xl font-black text-yellow-400 mb-2">8</div>
+              <p className="text-gray-200 font-semibold uppercase tracking-wide text-xs sm:text-sm">Awards Won</p>
             </div>
             <div className="text-center">
-              <div className="text-4xl lg:text-5xl font-black text-yellow-400 mb-2">15+</div>
-              <p className="text-gray-200 font-semibold uppercase tracking-wide text-sm">Years Active</p>
+              <div className="text-3xl sm:text-4xl lg:text-5xl font-black text-yellow-400 mb-2">15+</div>
+              <p className="text-gray-200 font-semibold uppercase tracking-wide text-xs sm:text-sm">Years Active</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Meet Our Team Members Section */}
-      <section className="py-20 bg-black/20 backdrop-blur-sm">
+      <section className="py-16 sm:py-20 bg-black/20 backdrop-blur-sm">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-4xl lg:text-5xl font-black text-white mb-4">Meet our Club Officers</h2>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white mb-4">Meet our Club Officers</h2>
             <div className="w-24 h-1 bg-yellow-500 mx-auto mb-6"></div>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 max-w-4xl mx-auto">
             {/* Team Member 1 */}
             <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-              <div className="flex justify-center items-center p-6">
+              <div className="flex justify-center items-center p-4 sm:p-6">
                 <img
                   src="justin.jpg"
                   alt=""
-                  className="w-48 h-48 object-cover rounded-full hover:scale-110 transition-transform duration-300 cursor-pointer filter brightness-110 contrast-110 saturate-110"
+                  className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 object-cover rounded-full hover:scale-110 transition-transform duration-300 cursor-pointer filter brightness-110 contrast-110 saturate-110"
                 />
               </div>
-              <div className="p-6">
-                <h3 className="text-xl font-bold text-white mb-1">Justin Chung</h3>
+              <div className="p-4 sm:p-6">
+                <h3 className="text-lg sm:text-xl font-bold text-white mb-1">Justin Chung</h3>
                 <p className="text-yellow-600 font-semibold mb-2">President</p>
                 <p className="text-sm text-gray-300 mb-2 font-medium">Junior</p>
               </div>
@@ -121,15 +123,15 @@ const Home: React.FC<HomeProps> = ({ setActiveTab }) => {
 
             {/* Team Member 2 */}
             <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-              <div className="flex justify-center items-center p-6">
+              <div className="flex justify-center items-center p-4 sm:p-6">
                 <img
                   src="sriram.png"
                   alt="Sriram Sivakumar"
-                  className="w-48 h-48 object-cover rounded-full hover:scale-110 transition-transform duration-300 cursor-pointer filter brightness-110 contrast-110 saturate-110"
+                  className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 object-cover rounded-full hover:scale-110 transition-transform duration-300 cursor-pointer filter brightness-110 contrast-110 saturate-110"
                 />
               </div>
-              <div className="p-6">
-                <h3 className="text-xl font-bold text-white mb-1">Sriram Sivakumar</h3>
+              <div className="p-4 sm:p-6">
+                <h3 className="text-lg sm:text-xl font-bold text-white mb-1">Sriram Sivakumar</h3>
                 <p className="text-yellow-600 font-semibold mb-2">Vice President</p>
                 <p className="text-sm text-gray-300 mb-2 font-medium">Senior</p>
               </div>
@@ -137,15 +139,15 @@ const Home: React.FC<HomeProps> = ({ setActiveTab }) => {
 
             {/* Team Member 3 */}
             <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-              <div className="flex justify-center items-center p-6">
+              <div className="flex justify-center items-center p-4 sm:p-6">
                 <img
                   src="diyaan.jpg"
                   alt="Diyaan Zinjuwaria"
-                  className="w-48 h-48 object-cover rounded-full hover:scale-110 transition-transform duration-300 cursor-pointer filter brightness-110 contrast-110 saturate-110"
+                  className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 object-cover rounded-full hover:scale-110 transition-transform duration-300 cursor-pointer filter brightness-110 contrast-110 saturate-110"
                 />
               </div>
-              <div className="p-6">
-                <h3 className="text-xl font-bold text-white mb-1">Diyaan Zinjuwaria</h3>
+              <div className="p-4 sm:p-6">
+                <h3 className="text-lg sm:text-xl font-bold text-white mb-1">Diyaan Zinjuwaria</h3>
                 <p className="text-yellow-600 font-semibold mb-2"> Secretary</p>
                 <p className="text-sm text-gray-300 mb-2 font-medium">Senior</p>
               </div>
@@ -153,16 +155,16 @@ const Home: React.FC<HomeProps> = ({ setActiveTab }) => {
 
             {/* Team Member 4 */}
             <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-              <div className="flex justify-center items-center p-6">
+              <div className="flex justify-center items-center p-4 sm:p-6">
                 <img
-                  src="moksh.png"
+                  src="Ryan.png"
                   alt="Emma Kim"
-                  className="w-48 h-48 object-cover rounded-full hover:scale-110 transition-transform duration-300 cursor-pointer filter brightness-110 contrast-110 saturate-110"
+                  className="w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 object-cover rounded-full hover:scale-110 transition-transform duration-300 cursor-pointer filter brightness-110 contrast-110 saturate-110"
                 />
               </div>
-              <div className="p-6">
-                <h3 className="text-xl font-bold text-white mb-1">Moksh Joshi</h3>
-                <p className="text-yellow-600 font-semibold mb-2">Fundraising & Outreach Lead</p>
+              <div className="p-4 sm:p-6">
+                <h3 className="text-lg sm:text-xl font-bold text-white mb-1">Ryan Stanley</h3>
+                <p className="text-yellow-600 font-semibold mb-2">Treasurer</p>
                 <p className="text-sm text-gray-300 mb-2 font-medium">Sophomore</p>
               </div>
             </div>

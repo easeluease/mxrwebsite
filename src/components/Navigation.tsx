@@ -15,6 +15,7 @@ const Navigation = ({ activeTab, setActiveTab }: NavigationProps) => {
     { id: 'about', label: 'About' },
     { id: 'teams', label: 'Our Teams', hasDropdown: true },
     { id: 'sponsors', label: 'Sponsors' },
+    { id: 'blogs', label: 'Blogs' },
     { id: 'contact', label: 'Contact' }
   ];
 
@@ -25,19 +26,18 @@ const Navigation = ({ activeTab, setActiveTab }: NavigationProps) => {
   return (
     <nav className="bg-gray-900 shadow-2xl sticky top-0 z-50 border-b border-blue-500/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between h-16">
+        <div className="flex justify-between h-20 sm:h-16">
           <div className="flex items-center">
             <div className="flex-shrink-0 flex items-center group">
               <img 
                 src="/image.png" 
                 alt="Milpitas Xtreme Robotics Logo" 
-                className="w-12 h-12 mr-3 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-blue-500/50 group-hover:scale-110 rounded-lg"
+                className="w-14 h-14 sm:w-12 sm:h-12 mr-3 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-blue-500/50 group-hover:scale-110 rounded-lg"
               />
               <div className="group-hover:text-blue-400 transition-colors duration-300">
-                <h1 className="text-xl font-black text-white tracking-tight">MXR</h1>
+                <h1 className="text-2xl sm:text-xl font-black text-white tracking-tight">MXR</h1>
               </div>
             </div>
-          </div>
           
           <div className="flex items-center">
             <div className="hidden md:ml-6 md:flex md:space-x-8">
@@ -104,7 +104,7 @@ const Navigation = ({ activeTab, setActiveTab }: NavigationProps) => {
             </div>
           </div>
 
-          <div className="md:hidden">
+            <div className="md:hidden absolute right-6 top-1/2 -translate-y-1/2">
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className="text-gray-300 hover:text-white focus:outline-none focus:text-white transition-colors duration-300 group"
@@ -167,7 +167,8 @@ const Navigation = ({ activeTab, setActiveTab }: NavigationProps) => {
           </div>
         </div>
       )}
-    </nav>
+      </div>
+      </nav>
   );
 };
 
