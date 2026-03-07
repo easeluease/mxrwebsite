@@ -12,30 +12,17 @@ const VexTeam: React.FC = () => {
 
   const teamMembers = [
     {
-      name: "Justin Chung",
-      role: "Team Captain",
-      year: "Junior",
-      image: "justin.png"
-    },
-    {
       name: "Justin Chung", 
-      role: "Build Lead",
+      role: "X Team Lead",
       year: "Junior",
       image: "justin.png"
     },
     {
-      name: "Oliver Ma",
-      role: "Code Lead",
-      year: "Senior", 
-      image: "oliver.png"
+      name: "Moksh Joshi",
+      role: "Y Team Lead",
+      year: "Sophomore", 
+      image: "moksh.png"
     },
-    {
-      name: "Emma Kim",
-      role: "Driver",
-      year: "Sophomore",
-      specialty: "Robot Operation",
-      image: "https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=400&h=400"
-    }
   ];
 
   return (
@@ -103,8 +90,8 @@ const VexTeam: React.FC = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 max-w-4xl mx-auto">
-            {teamMembers.slice(0, 3).map((member, index) => (
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 max-w-4xl mx-auto">
+            {teamMembers.map((member, index) => (
               <div key={index} className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
                 <div className="flex justify-center items-center p-4 sm:p-6">
                   <img

@@ -27,7 +27,7 @@ const FtcTeam: React.FC = () => {
       name: "Arnav Gupta",
       role: "Software Lead",
       year: "Sophomore", 
-      image: "gupta.jpg"
+      image: "guptamain.png"
     },
     {
       name: "Maya Patel",
@@ -92,7 +92,7 @@ const FtcTeam: React.FC = () => {
             </div>
             <div>
               <img
-                src="ftcmeeting.jpg"
+                src="ftc1.png"
                 alt="FTC Robot"
                 className="w-full h-64 sm:h-80 md:h-96 object-contain rounded-2xl shadow-lg hover:scale-110 transition-transform duration-300 cursor-pointer"
               />
