@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Navigation from './components/Navigation';
 import SponsorButton from './components/SponsorButton';
 import Home from './components/Home';
@@ -46,6 +47,8 @@ function App() {
       
       {/* Floating Sponsor Button */}
       <SponsorButton setActiveTab={handleTabChange} />
+      
+      <Analytics />
       
       {/* Footer */}
       <footer className="bg-gray-900 text-white py-8 sm:py-12">
